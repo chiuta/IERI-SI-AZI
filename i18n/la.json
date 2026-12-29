@@ -1,0 +1,40 @@
+{
+ "tagline": "tunc et nunc",
+ "singular": "Photographema vetus",
+ "fields": {
+  "year": "Annus",
+  "author": "Auctor",
+  "license": "Licentia"
+ },
+ "reports": {
+  "ok": "✅ Locus rectus",
+  "place": "📍 Locus falsus",
+  "missing": "❌ Non iam conspicitur"
+ },
+ "landing": {
+  "headline": "Qua specie hic locus olim erat?",
+  "lead": "Photographemata ante annum 1970 facta in tabula (Romania). Adi eundem locum et compara, aut imaginibus familiae tuae utere.",
+  "cards": [
+   [
+    "🖼️",
+    "Imagines tuae",
+    "Imaginem veterem novae cursore superpone. In telephono manent."
+   ],
+   [
+    "📜",
+    "Auctor et licentia",
+    "Photographemata ex Wikimedia Commons veniunt."
+   ]
+  ],
+  "faq": [
+   [
+    "Cur tam paucae imagines?",
+    "Commons paucissima photographemata vetera cum coordinatis habet, plerumque Bucarestii et Cibinii. Imagines familiae illuc addere potes si ius eas edendi habes."
+   ],
+   [
+    "Suntne omnes prospectus loci?",
+    "Non necessario: quaedam esse possunt documenta, res aut picturae ibi photographatae."
+   ]
+  ]
+ }
+}

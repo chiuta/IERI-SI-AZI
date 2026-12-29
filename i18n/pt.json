@@ -1,0 +1,40 @@
+{
+ "tagline": "antes e agora",
+ "singular": "Fotografia antiga",
+ "fields": {
+  "year": "Ano",
+  "author": "Autor",
+  "license": "Licença"
+ },
+ "reports": {
+  "ok": "✅ Local certo",
+  "place": "📍 Local errado",
+  "missing": "❌ Já não se vê"
+ },
+ "landing": {
+  "headline": "Como era isto aqui?",
+  "lead": "Fotografias anteriores a 1970 num mapa (Roménia). Vai ao mesmo sítio e compara, ou usa as tuas fotos de família.",
+  "cards": [
+   [
+    "🖼️",
+    "As tuas fotos",
+    "Sobrepõe uma foto antiga a uma nova com um cursor. Ficam no telemóvel."
+   ],
+   [
+    "📜",
+    "Autor e licença",
+    "As fotografias vêm do Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Porque há tão poucas fotos?",
+    "O Commons tem muito poucas fotos antigas com coordenadas, sobretudo de Bucareste e Sibiu. Podes adicionar lá fotos de família se tiveres o direito de as publicar."
+   ],
+   [
+    "São todas vistas do local?",
+    "Não necessariamente: algumas podem ser documentos, objetos ou pinturas fotografados lá."
+   ]
+  ]
+ }
+}

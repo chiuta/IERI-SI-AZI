@@ -1,0 +1,40 @@
+{
+ "tagline": "wtedy i dziś",
+ "singular": "Stara fotografia",
+ "fields": {
+  "year": "Rok",
+  "author": "Autor",
+  "license": "Licencja"
+ },
+ "reports": {
+  "ok": "✅ Dobre miejsce",
+  "place": "📍 Złe miejsce",
+  "missing": "❌ Już nie widać"
+ },
+ "landing": {
+  "headline": "Jak tu kiedyś wyglądało?",
+  "lead": "Fotografie sprzed 1970 r. na mapie (Rumunia). Idź w to samo miejsce i porównaj albo użyj rodzinnych zdjęć.",
+  "cards": [
+   [
+    "🖼️",
+    "Twoje zdjęcia",
+    "Nałóż stare zdjęcie na nowe i porównaj suwakiem. Zdjęcia zostają w telefonie."
+   ],
+   [
+    "📜",
+    "Autor i licencja",
+    "Fotografie pochodzą z Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Dlaczego tak mało zdjęć?",
+    "Commons ma bardzo mało starych zdjęć ze współrzędnymi, głównie z Bukaresztu i Sybina. Możesz tam dodać rodzinne zdjęcia, jeśli masz prawo je opublikować."
+   ],
+   [
+    "Czy wszystkie przedstawiają widoki miejsca?",
+    "Niekoniecznie: niektóre mogą przedstawiać dokumenty, przedmioty lub obrazy sfotografowane w tym miejscu."
+   ]
+  ]
+ }
+}

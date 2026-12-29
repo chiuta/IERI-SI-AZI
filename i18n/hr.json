@@ -1,0 +1,40 @@
+{
+ "tagline": "nekad i danas",
+ "singular": "Stara fotografija",
+ "fields": {
+  "year": "Godina",
+  "author": "Autor",
+  "license": "Licencija"
+ },
+ "reports": {
+  "ok": "✅ Točno mjesto",
+  "place": "📍 Pogrešno mjesto",
+  "missing": "❌ Više se ne vidi"
+ },
+ "landing": {
+  "headline": "Kako je ovdje izgledalo?",
+  "lead": "Fotografije snimljene prije 1970. na karti (Rumunjska). Otiđi na isto mjesto i usporedi ili upotrijebi obiteljske fotografije.",
+  "cards": [
+   [
+    "🖼️",
+    "Tvoje fotografije",
+    "Preklopi staru fotografiju preko nove s klizačem. Ostaju na telefonu."
+   ],
+   [
+    "📜",
+    "Autor i licencija",
+    "Fotografije dolaze s Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Zašto je tako malo fotografija?",
+    "Commons ima vrlo malo starih fotografija s koordinatama, uglavnom u Bukureštu i Sibiuu. Ondje možeš dodati obiteljske fotografije ako ih imaš pravo objaviti."
+   ],
+   [
+    "Prikazuju li sve to mjesto?",
+    "Ne nužno: neke mogu biti dokumenti, predmeti ili slike fotografirani ondje."
+   ]
+  ]
+ }
+}

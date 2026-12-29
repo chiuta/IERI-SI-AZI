@@ -1,0 +1,40 @@
+{
+ "tagline": "dün ve bugün",
+ "singular": "Eski fotoğraf",
+ "fields": {
+  "year": "Yıl",
+  "author": "Fotoğrafçı",
+  "license": "Lisans"
+ },
+ "reports": {
+  "ok": "✅ Yer doğru",
+  "place": "📍 Yer yanlış",
+  "missing": "❌ Artık görünmüyor"
+ },
+ "landing": {
+  "headline": "Burası eskiden nasıldı?",
+  "lead": "1970 öncesi fotoğraflar haritada (Romanya). Aynı noktaya git ve karşılaştır ya da aile fotoğraflarını kullan.",
+  "cards": [
+   [
+    "🖼️",
+    "Kendi fotoğrafların",
+    "Eski bir fotoğrafı kaydırıcıyla yenisinin üstüne bindir. Fotoğraflar telefonda kalır."
+   ],
+   [
+    "📜",
+    "Fotoğrafçı ve lisans",
+    "Fotoğraflar Wikimedia Commons'tan gelir."
+   ]
+  ],
+  "faq": [
+   [
+    "Neden bu kadar az fotoğraf var?",
+    "Commons'ta koordinatlı eski fotoğraf çok az; çoğu Bükreş ve Sibiu'dan. Yayımlama hakkın varsa aile fotoğraflarını oraya ekleyebilirsin."
+   ],
+   [
+    "Hepsi yerin manzarası mı?",
+    "Şart değil: bazıları orada fotoğraflanmış belgeler, nesneler ya da tablolar olabilir."
+   ]
+  ]
+ }
+}

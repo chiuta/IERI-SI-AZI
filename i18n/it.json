@@ -1,0 +1,40 @@
+{
+ "tagline": "ieri e oggi",
+ "singular": "Foto d’epoca",
+ "fields": {
+  "year": "Anno",
+  "author": "Autore",
+  "license": "Licenza"
+ },
+ "reports": {
+  "ok": "✅ Luogo giusto",
+  "place": "📍 Luogo sbagliato",
+  "missing": "❌ Non più visibile"
+ },
+ "landing": {
+  "headline": "Com’era qui?",
+  "lead": "Fotografie di prima del 1970 su una mappa (Romania). Vai nello stesso punto e confronta, oppure usa le foto di famiglia.",
+  "cards": [
+   [
+    "🖼️",
+    "Le tue foto",
+    "Sovrapponi una foto vecchia a una nuova con un cursore. Restano sul telefono."
+   ],
+   [
+    "📜",
+    "Autore e licenza",
+    "Le fotografie vengono da Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Perché così poche foto?",
+    "Commons ha pochissime foto vecchie con coordinate, soprattutto a Bucarest e Sibiu. Puoi aggiungervi foto di famiglia se hai il diritto di pubblicarle."
+   ],
+   [
+    "Sono tutte vedute del luogo?",
+    "Non per forza: alcune possono essere documenti, oggetti o dipinti fotografati lì."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "tagline": "tiam kaj nun",
+ "singular": "Malnova foto",
+ "fields": {
+  "year": "Jaro",
+  "author": "Aŭtoro",
+  "license": "Permesilo"
+ },
+ "reports": {
+  "ok": "✅ Ĝusta loko",
+  "place": "📍 Erara loko",
+  "missing": "❌ Ne plu videbla"
+ },
+ "landing": {
+  "headline": "Kiel aspektis ĉi tie?",
+  "lead": "Fotoj de antaŭ 1970 sur mapo (Rumanio). Iru al la sama loko kaj komparu, aŭ uzu viajn familiajn fotojn.",
+  "cards": [
+   [
+    "🖼️",
+    "Viaj propraj fotoj",
+    "Surmetu malnovan foton sur novan per glitilo. Ili restas en la telefono."
+   ],
+   [
+    "📜",
+    "Aŭtoro kaj permesilo",
+    "La fotoj venas el Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Kial tiel malmultaj fotoj?",
+    "Commons havas tre malmultajn malnovajn fotojn kun koordinatoj, plejparte en Bukareŝto kaj Sibiu. Vi povas aldoni tie familiajn fotojn, se vi rajtas publikigi ilin."
+   ],
+   [
+    "Ĉu ĉiuj estas vidaĵoj de la loko?",
+    "Ne nepre: iuj povas esti dokumentoj, objektoj aŭ pentraĵoj fotitaj tie."
+   ]
+  ]
+ }
+}

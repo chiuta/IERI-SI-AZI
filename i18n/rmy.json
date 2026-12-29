@@ -1,0 +1,40 @@
+{
+ "tagline": "atunć thaj akana",
+ "singular": "Purano patreto",
+ "fields": {
+  "year": "Berś",
+  "author": "Autori",
+  "license": "Licènca"
+ },
+ "reports": {
+  "ok": "✅ Vorta than",
+  "place": "📍 Dośalo than",
+  "missing": "❌ Maj na dićhol"
+ },
+ "landing": {
+  "headline": "Sar dićholas athe?",
+  "lead": "Patretură anglal 1970 pe harta (Rumùnia). ʒa po korkorro than thaj dikh paśal paśe, vaj labăr ćire familiaqe patretură.",
+  "cards": [
+   [
+    "🖼️",
+    "Ćire patretură",
+    "Thov jekh purano patreto opral jekh nevo, sliderosa. Aćhen po telefono."
+   ],
+   [
+    "📜",
+    "Autori thaj licènca",
+    "E patretură aven andar Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Soske si kade xari patretură?",
+    "Commons si les but xari purane patretură koordinatença, maj but ande Bukurèśti thaj Sibiu. Śaj thos othe familiaqe patretură te si tut o ćaćipen te inkales len."
+   ],
+   [
+    "Sa sikaven o than?",
+    "Na sagda: varesave śaj te aven dokumèntur, bută vaj pintimata patretome othe."
+   ]
+  ]
+ }
+}

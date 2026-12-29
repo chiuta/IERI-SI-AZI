@@ -1,0 +1,40 @@
+{
+ "tagline": "o vaqıt ve şimdi",
+ "singular": "Eski fotoresim",
+ "fields": {
+  "year": "Yıl",
+  "author": "Müellif",
+  "license": "Litsenziya"
+ },
+ "reports": {
+  "ok": "✅ Yer doğru",
+  "place": "📍 Yer yañlış",
+  "missing": "❌ Artıq körünmey"
+ },
+ "landing": {
+  "headline": "Bu yer evel nasıl edi?",
+  "lead": "1970 senesinden evelki fotoresimler haritada (Romaniya). Aynı yerge barıp teñeştir yaki aile resimleriñni qullan.",
+  "cards": [
+   [
+    "🖼️",
+    "Öz resimleriñ",
+    "Eski resimni yañısınıñ üstüne sürgünen qoy. Olar telefonda qala."
+   ],
+   [
+    "📜",
+    "Müellif ve litsenziya",
+    "Fotoresimler Wikimedia Commons'tan kele."
+   ]
+  ],
+  "faq": [
+   [
+    "Niçün resim bu qadar az?",
+    "Commons'ta koordinatlı eski resimler pek az, esasen Bükreş ve Sibiu'da. Derc etmege aqqıñ olsa, aile resimlerini anda qoşıp olasıñ."
+   ],
+   [
+    "Olarnıñ episi yerniñ körünişimi?",
+    "Er vaqıt degil: bazıları anda resimge alınğan vesiqalar, eşyalar yaki tablolar olmaq mümkün."
+   ]
+  ]
+ }
+}

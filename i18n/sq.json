@@ -1,0 +1,40 @@
+{
+ "tagline": "atëherë dhe tani",
+ "singular": "Fotografi e vjetër",
+ "fields": {
+  "year": "Viti",
+  "author": "Autori",
+  "license": "Licenca"
+ },
+ "reports": {
+  "ok": "✅ Vendi i saktë",
+  "place": "📍 Vend i gabuar",
+  "missing": "❌ S'shihet më"
+ },
+ "landing": {
+  "headline": "Si dukej këtu?",
+  "lead": "Fotografi nga para vitit 1970 në hartë (Rumani). Shko në të njëjtin vend dhe krahaso, ose përdor fotot e familjes.",
+  "cards": [
+   [
+    "🖼️",
+    "Fotot e tua",
+    "Vendos një foto të vjetër mbi një të re me rrëshqitës. Mbeten në telefon."
+   ],
+   [
+    "📜",
+    "Autori dhe licenca",
+    "Fotografitë vijnë nga Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Pse ka kaq pak foto?",
+    "Commons ka shumë pak foto të vjetra me koordinata, kryesisht në Bukuresht dhe Sibiu. Mund të shtosh atje foto familjare nëse ke të drejtë t'i publikosh."
+   ],
+   [
+    "A janë të gjitha pamje të vendit?",
+    "Jo domosdoshmërisht: disa mund të jenë dokumente, sende ose piktura të fotografuara atje."
+   ]
+  ]
+ }
+}

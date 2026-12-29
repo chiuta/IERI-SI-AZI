@@ -1,0 +1,40 @@
+{
+ "tagline": "vtedy a teraz",
+ "singular": "Stará fotografia",
+ "fields": {
+  "year": "Rok",
+  "author": "Autor",
+  "license": "Licencia"
+ },
+ "reports": {
+  "ok": "✅ Správne miesto",
+  "place": "📍 Nesprávne miesto",
+  "missing": "❌ Už to nevidno"
+ },
+ "landing": {
+  "headline": "Ako to tu vyzeralo?",
+  "lead": "Fotografie spred roku 1970 na mape (Rumunsko). Choď na to isté miesto a porovnaj, alebo použi rodinné fotky.",
+  "cards": [
+   [
+    "🖼️",
+    "Vlastné fotky",
+    "Prelož starú fotku cez novú a porovnaj ich posuvníkom. Zostávajú v telefóne."
+   ],
+   [
+    "📜",
+    "Autor a licencia",
+    "Fotografie pochádzajú z Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Prečo je tak málo fotografií?",
+    "Commons má veľmi málo starých fotiek so súradnicami, väčšinou z Bukurešti a Sibiu. Môžeš tam pridať rodinné fotky, ak máš právo ich zverejniť."
+   ],
+   [
+    "Sú to všetko pohľady na dané miesto?",
+    "Nie nevyhnutne: niektoré môžu zachytávať dokumenty, predmety alebo obrazy, ktoré sú tam len odfotené."
+   ]
+  ]
+ }
+}
