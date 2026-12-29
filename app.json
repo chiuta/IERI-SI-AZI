@@ -1,0 +1,215 @@
+{
+  "id": "ieri",
+  "repo": "IERI-SI-AZI",
+  "name": "IERI ȘI AZI",
+  "icon": "📜",
+  "color": "#795548",
+  "data": "https://chiuta.ro/vatra-date/ieri/",
+  "tag": "vatra-ieri",
+  "version": "0.6.0",
+  "compare": true,
+  "bad": [],
+  "filters": [],
+  "tagline": "atunci și acum",
+  "singular": "Fotografie veche",
+  "fields": {
+    "year": "An",
+    "author": "Autor",
+    "license": "Licență"
+  },
+  "reports": {
+    "ok": "✅ Locul e corect",
+    "place": "📍 Loc greșit",
+    "missing": "❌ Nu se mai vede"
+  },
+  "i18n": {
+    "en": {
+      "tagline": "then and now",
+      "singular": "Old photograph",
+      "fields": {
+        "year": "Year",
+        "author": "Author",
+        "license": "Licence"
+      },
+      "reports": {
+        "ok": "✅ Right place",
+        "place": "📍 Wrong place",
+        "missing": "❌ No longer visible"
+      }
+    },
+    "hu": {
+      "tagline": "akkor és most",
+      "singular": "Régi fénykép",
+      "fields": {
+        "year": "Év",
+        "author": "Szerző",
+        "license": "Licenc"
+      },
+      "reports": {
+        "ok": "✅ Jó a hely",
+        "place": "📍 Rossz hely",
+        "missing": "❌ Már nem látszik"
+      }
+    },
+    "de": {
+      "tagline": "damals und heute",
+      "singular": "Alte Fotografie",
+      "fields": {
+        "year": "Jahr",
+        "author": "Autor",
+        "license": "Lizenz"
+      },
+      "reports": {
+        "ok": "✅ Ort stimmt",
+        "place": "📍 Falscher Ort",
+        "missing": "❌ Nicht mehr zu sehen"
+      }
+    },
+    "fr": {
+      "tagline": "hier et aujourd’hui",
+      "singular": "Photo ancienne",
+      "fields": {
+        "year": "Année",
+        "author": "Auteur",
+        "license": "Licence"
+      },
+      "reports": {
+        "ok": "✅ Bon endroit",
+        "place": "📍 Mauvais endroit",
+        "missing": "❌ Plus visible"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Cum arăta aici?",
+      "lead": "Fotografii de dinainte de 1970, pe hartă. Du-te în același loc și compară, sau folosește pozele tale de familie.",
+      "cards": [
+        [
+          "🖼️",
+          "Pozele tale",
+          "Suprapui o poză veche peste una de azi, cu glisor. Rămân pe telefon."
+        ],
+        [
+          "📜",
+          "Cu autor și licență",
+          "Fotografiile vin de pe Wikimedia Commons."
+        ]
+      ],
+      "faq": [
+        [
+          "De ce sunt puține fotografii?",
+          "Commons are foarte puține fotografii vechi cu coordonate, mai ales în București și Sibiu. Poți adăuga acolo poze de familie pe care ai dreptul să le publici."
+        ],
+        [
+          "Sunt toate vederi ale locului?",
+          "Nu neapărat: printre ele pot fi documente, obiecte sau tablouri fotografiate acolo."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "What did it look like here?",
+      "lead": "Photographs from before 1970 on a map (Romania). Go to the same spot and compare, or use your family photos.",
+      "cards": [
+        [
+          "🖼️",
+          "Your own photos",
+          "Overlay an old photo on a new one with a slider. They stay on the phone."
+        ],
+        [
+          "📜",
+          "Author and licence",
+          "Photographs come from Wikimedia Commons."
+        ]
+      ],
+      "faq": [
+        [
+          "Why so few photos?",
+          "Commons has very few old photos with coordinates, mostly in Bucharest and Sibiu. You can add family photos there if you have the right to publish them."
+        ],
+        [
+          "Are they all views of the place?",
+          "Not necessarily: some may be documents, objects or paintings photographed there."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Milyen volt itt?",
+      "lead": "1970 előtti fényképek Romániából a térképen. Menj ugyanoda és hasonlítsd össze, vagy használd a családi képeidet.",
+      "cards": [
+        [
+          "🖼️",
+          "Saját képek",
+          "Régi képet teszel egy mai fölé, csúszkával. A telefonon maradnak."
+        ],
+        [
+          "📜",
+          "Szerzővel és licenccel",
+          "A képek a Wikimedia Commonsról származnak."
+        ]
+      ],
+      "faq": [
+        [
+          "Miért ilyen kevés a kép?",
+          "A Commonson kevés a koordinátás régi kép, főleg Bukarestben és Nagyszebenben. Feltölthetsz családi képet, ha jogod van közzétenni."
+        ],
+        [
+          "Mind a helyet ábrázolja?",
+          "Nem feltétlenül: lehet köztük dokumentum, tárgy vagy festmény."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wie sah es hier aus?",
+      "lead": "Fotos aus Rumänien von vor 1970 auf der Karte. Geh an dieselbe Stelle und vergleiche, oder nimm deine Familienfotos.",
+      "cards": [
+        [
+          "🖼️",
+          "Eigene Fotos",
+          "Altes Foto mit Regler über ein neues legen. Sie bleiben auf dem Telefon."
+        ],
+        [
+          "📜",
+          "Mit Autor und Lizenz",
+          "Die Fotos stammen von Wikimedia Commons."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum so wenige?",
+          "Commons hat kaum alte Fotos mit Koordinaten, vor allem aus Bukarest und Sibiu. Du kannst Familienfotos ergänzen, wenn du sie veröffentlichen darfst."
+        ],
+        [
+          "Zeigen alle den Ort?",
+          "Nicht unbedingt: auch Dokumente, Objekte oder Gemälde sind möglich."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "À quoi cela ressemblait-il ?",
+      "lead": "Des photos de Roumanie d’avant 1970 sur une carte. Allez au même endroit et comparez, ou utilisez vos photos de famille.",
+      "cards": [
+        [
+          "🖼️",
+          "Vos photos",
+          "Superposez une photo ancienne et une récente avec un curseur. Elles restent sur le téléphone."
+        ],
+        [
+          "📜",
+          "Auteur et licence",
+          "Les photos viennent de Wikimedia Commons."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi si peu de photos ?",
+          "Commons compte très peu de photos anciennes géolocalisées, surtout à Bucarest et Sibiu. Vous pouvez y ajouter des photos de famille si vous en avez le droit."
+        ],
+        [
+          "Montrent-elles toutes le lieu ?",
+          "Pas forcément : documents, objets ou tableaux peuvent s’y trouver."
+        ]
+      ]
+    }
+  }
+}
