@@ -1,0 +1,40 @@
+{
+ "tagline": "noon at ngayon",
+ "singular": "Lumang litrato",
+ "fields": {
+  "year": "Taon",
+  "author": "May-akda",
+  "license": "Lisensiya"
+ },
+ "reports": {
+  "ok": "✅ Tamang lugar",
+  "place": "📍 Maling lugar",
+  "missing": "❌ Hindi na nakikita"
+ },
+ "landing": {
+  "headline": "Ano ang itsura rito noon?",
+  "lead": "Mga litrato bago ang 1970 sa isang mapa (Romania). Pumunta sa parehong puwesto at maghambing, o gamitin ang iyong mga larawang pampamilya.",
+  "cards": [
+   [
+    "🖼️",
+    "Sarili mong mga larawan",
+    "Ipatong ang lumang larawan sa bago gamit ang slider. Mananatili ang mga ito sa telepono."
+   ],
+   [
+    "📜",
+    "May-akda at lisensiya",
+    "Galing sa Wikimedia Commons ang mga litrato."
+   ]
+  ],
+  "faq": [
+   [
+    "Bakit kakaunti ang larawan?",
+    "Kakaunti ang lumang larawan sa Commons na may coordinates, karamihan sa Bucharest at Sibiu. Maaari kang magdagdag doon ng larawang pampamilya kung may karapatan kang ilathala ang mga ito."
+   ],
+   [
+    "Lahat ba ay tanawin ng lugar?",
+    "Hindi naman: ang ilan ay maaaring mga dokumento, bagay o pinta na kinunan doon."
+   ]
+  ]
+ }
+}

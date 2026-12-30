@@ -1,0 +1,40 @@
+{
+ "tagline": "før og nå",
+ "singular": "Gammelt fotografi",
+ "fields": {
+  "year": "År",
+  "author": "Fotograf",
+  "license": "Lisens"
+ },
+ "reports": {
+  "ok": "✅ Riktig sted",
+  "place": "📍 Feil sted",
+  "missing": "❌ Ikke lenger synlig"
+ },
+ "landing": {
+  "headline": "Hvordan så det ut her?",
+  "lead": "Fotografier fra før 1970 på et kart (Romania). Gå til samme sted og sammenlign, eller bruk familiebildene dine.",
+  "cards": [
+   [
+    "🖼️",
+    "Dine egne bilder",
+    "Legg et gammelt bilde over et nytt med en glidebryter. De blir på telefonen."
+   ],
+   [
+    "📜",
+    "Fotograf og lisens",
+    "Fotografiene kommer fra Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvorfor så få bilder?",
+    "Commons har svært få gamle bilder med koordinater, mest fra București og Sibiu. Du kan legge til familiebilder der hvis du har rett til å publisere dem."
+   ],
+   [
+    "Viser alle bildene selve stedet?",
+    "Ikke nødvendigvis: noen kan være dokumenter, gjenstander eller malerier fotografert der."
+   ]
+  ]
+ }
+}
