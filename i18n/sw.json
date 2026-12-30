@@ -1,0 +1,40 @@
+{
+ "tagline": "zamani na sasa",
+ "singular": "Picha ya kale",
+ "fields": {
+  "year": "Mwaka",
+  "author": "Mwandishi",
+  "license": "Leseni"
+ },
+ "reports": {
+  "ok": "✅ Mahali sahihi",
+  "place": "📍 Mahali si sahihi",
+  "missing": "❌ Haionekani tena"
+ },
+ "landing": {
+  "headline": "Hapa palionekanaje?",
+  "lead": "Picha za kabla ya 1970 kwenye ramani (Romania). Nenda mahali hapohapo ulinganishe, au tumia picha za familia yako.",
+  "cards": [
+   [
+    "🖼️",
+    "Picha zako mwenyewe",
+    "Weka picha ya zamani juu ya mpya kwa kitelezi. Zinabaki kwenye simu."
+   ],
+   [
+    "📜",
+    "Mwandishi na leseni",
+    "Picha zinatoka Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Kwa nini picha ni chache sana?",
+    "Commons ina picha chache mno za zamani zenye viwianishi, nyingi za Bukarest na Sibiu. Unaweza kuongeza picha za familia huko ikiwa una haki ya kuzichapisha."
+   ],
+   [
+    "Je, zote ni mandhari ya mahali hapo?",
+    "Si lazima: baadhi zinaweza kuwa nyaraka, vitu au michoro iliyopigwa picha hapo."
+   ]
+  ]
+ }
+}
