@@ -1,0 +1,40 @@
+{
+ "tagline": "xưa và nay",
+ "singular": "Ảnh xưa",
+ "fields": {
+  "year": "Năm",
+  "author": "Tác giả",
+  "license": "Giấy phép"
+ },
+ "reports": {
+  "ok": "✅ Đúng chỗ",
+  "place": "📍 Sai chỗ",
+  "missing": "❌ Không còn thấy"
+ },
+ "landing": {
+  "headline": "Ngày xưa nơi này trông thế nào?",
+  "lead": "Ảnh chụp trước năm 1970 trên bản đồ (Romania). Đến đúng chỗ đó để so sánh, hoặc dùng ảnh gia đình bạn.",
+  "cards": [
+   [
+    "🖼️",
+    "Ảnh của riêng bạn",
+    "Chồng ảnh cũ lên ảnh mới bằng thanh trượt. Ảnh chỉ nằm trên điện thoại."
+   ],
+   [
+    "📜",
+    "Tác giả và giấy phép",
+    "Ảnh lấy từ Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Sao ít ảnh vậy?",
+    "Commons có rất ít ảnh cũ kèm tọa độ, chủ yếu ở Bucharest và Sibiu. Bạn có thể thêm ảnh gia đình ở đó nếu có quyền công bố."
+   ],
+   [
+    "Ảnh nào cũng là quang cảnh nơi đó?",
+    "Chưa chắc: một số có thể là tài liệu, đồ vật hay tranh được chụp tại đó."
+   ]
+  ]
+ }
+}
