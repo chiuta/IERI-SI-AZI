@@ -1,0 +1,40 @@
+{
+ "tagline": "siis ja praegu",
+ "singular": "Vana foto",
+ "fields": {
+  "year": "Aasta",
+  "author": "Autor",
+  "license": "Litsents"
+ },
+ "reports": {
+  "ok": "✅ Õige koht",
+  "place": "📍 Vale koht",
+  "missing": "❌ Pole enam näha"
+ },
+ "landing": {
+  "headline": "Milline nägi see koht välja?",
+  "lead": "Enne 1970. aastat tehtud fotod kaardil (Rumeenia). Mine samasse kohta ja võrdle või kasuta perefotosid.",
+  "cards": [
+   [
+    "🖼️",
+    "Sinu enda fotod",
+    "Aseta vana foto uue peale ja liiguta liugurit. Fotod jäävad telefoni."
+   ],
+   [
+    "📜",
+    "Autor ja litsents",
+    "Fotod pärinevad Wikimedia Commonsist."
+   ]
+  ],
+  "faq": [
+   [
+    "Miks nii vähe fotosid?",
+    "Commonsis on väga vähe koordinaatidega vanu fotosid, peamiselt Bukarestist ja Sibiust. Võid lisada sinna perefotosid, kui sul on õigus neid avaldada."
+   ],
+   [
+    "Kas kõik näitavad seda kohta?",
+    "Mitte tingimata: mõned võivad olla seal pildistatud dokumendid, esemed või maalid."
+   ]
+  ]
+ }
+}

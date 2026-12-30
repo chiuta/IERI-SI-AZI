@@ -1,0 +1,40 @@
+{
+ "tagline": "toen en nu",
+ "singular": "Oude foto",
+ "fields": {
+  "year": "Jaar",
+  "author": "Maker",
+  "license": "Licentie"
+ },
+ "reports": {
+  "ok": "✅ Juiste plek",
+  "place": "📍 Verkeerde plek",
+  "missing": "❌ Niet meer te zien"
+ },
+ "landing": {
+  "headline": "Hoe zag het hier eruit?",
+  "lead": "Foto’s van vóór 1970 op een kaart (Roemenië). Ga naar dezelfde plek en vergelijk, of gebruik je familiefoto’s.",
+  "cards": [
+   [
+    "🖼️",
+    "Je eigen foto’s",
+    "Leg een oude foto over een nieuwe met een schuifregelaar. Ze blijven op je telefoon."
+   ],
+   [
+    "📜",
+    "Maker en licentie",
+    "De foto’s komen van Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Waarom zo weinig foto’s?",
+    "Commons heeft heel weinig oude foto’s met coördinaten, vooral uit Boekarest en Sibiu. Je kunt daar familiefoto’s toevoegen als je ze mag publiceren."
+   ],
+   [
+    "Tonen ze allemaal de plek zelf?",
+    "Niet per se: sommige zijn misschien documenten, voorwerpen of schilderijen die daar zijn gefotografeerd."
+   ]
+  ]
+ }
+}

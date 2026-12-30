@@ -1,0 +1,40 @@
+{
+ "tagline": "dak iż-żmien u llum",
+ "singular": "Ritratt antik",
+ "fields": {
+  "year": "Sena",
+  "author": "Awtur",
+  "license": "Liċenzja"
+ },
+ "reports": {
+  "ok": "✅ Post tajjeb",
+  "place": "📍 Post ħażin",
+  "missing": "❌ M’għadux jidher"
+ },
+ "landing": {
+  "headline": "Kif kien jidher hawn?",
+  "lead": "Ritratti minn qabel l-1970 fuq mappa (Rumanija). Mur fl-istess post u qabbel, jew uża r-ritratti tal-familja.",
+  "cards": [
+   [
+    "🖼️",
+    "Ir-ritratti tiegħek",
+    "Poġġi ritratt qadim fuq wieħed ġdid bi slajder. Jibqgħu fuq it-telefon."
+   ],
+   [
+    "📜",
+    "Awtur u liċenzja",
+    "Ir-ritratti ġejjin minn Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Għaliex hemm daqshekk ftit ritratti?",
+    "Commons għandu ftit wisq ritratti antiki b’koordinati, l-aktar minn Bukarest u Sibiu. Tista’ żżid hemm ritratti tal-familja jekk għandek dritt tippubblikahom."
+   ],
+   [
+    "Kollha juru l-post innifsu?",
+    "Mhux bilfors: xi wħud jistgħu jkunu dokumenti, oġġetti jew pitturi ritrattati hemm."
+   ]
+  ]
+ }
+}

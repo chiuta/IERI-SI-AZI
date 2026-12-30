@@ -1,0 +1,40 @@
+{
+ "tagline": "toreiz un tagad",
+ "singular": "Veca fotogrāfija",
+ "fields": {
+  "year": "Gads",
+  "author": "Autors",
+  "license": "Licence"
+ },
+ "reports": {
+  "ok": "✅ Pareizā vieta",
+  "place": "📍 Nepareiza vieta",
+  "missing": "❌ Vairs nav redzams"
+ },
+ "landing": {
+  "headline": "Kā šeit izskatījās?",
+  "lead": "Fotogrāfijas no laika pirms 1970. gada kartē (Rumānija). Aizej uz to pašu vietu un salīdzini vai izmanto ģimenes foto.",
+  "cards": [
+   [
+    "🖼️",
+    "Tavi foto",
+    "Uzliec vecu foto virs jauna ar slīdni. Tie paliek tālrunī."
+   ],
+   [
+    "📜",
+    "Autors un licence",
+    "Fotogrāfijas ir no Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Kāpēc tik maz foto?",
+    "Commons ir ļoti maz vecu foto ar koordinātām, galvenokārt no Bukarestes un Sibiu. Vari tur pievienot ģimenes foto, ja tev ir tiesības tos publicēt."
+   ],
+   [
+    "Vai visos redzama pati vieta?",
+    "Ne obligāti: daži var būt tur fotografēti dokumenti, priekšmeti vai gleznas."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "tagline": "ennen ja nyt",
+ "singular": "Vanha valokuva",
+ "fields": {
+  "year": "Vuosi",
+  "author": "Tekijä",
+  "license": "Lisenssi"
+ },
+ "reports": {
+  "ok": "✅ Oikea paikka",
+  "place": "📍 Väärä paikka",
+  "missing": "❌ Ei enää näkyvissä"
+ },
+ "landing": {
+  "headline": "Miltä täällä näytti?",
+  "lead": "Ennen vuotta 1970 otettuja kuvia kartalla (Romania). Mene samaan paikkaan ja vertaa, tai käytä perhekuvia.",
+  "cards": [
+   [
+    "🖼️",
+    "Omat kuvasi",
+    "Aseta vanha kuva uuden päälle liukusäätimellä. Ne pysyvät puhelimessa."
+   ],
+   [
+    "📜",
+    "Tekijä ja lisenssi",
+    "Valokuvat ovat Wikimedia Commonsista."
+   ]
+  ],
+  "faq": [
+   [
+    "Miksi kuvia on niin vähän?",
+    "Commonsissa on hyvin vähän vanhoja kuvia, joissa on koordinaatit, enimmäkseen Bukarestista ja Sibiusta. Voit lisätä sinne perhekuvia, jos sinulla on oikeus julkaista ne."
+   ],
+   [
+    "Esittävätkö kaikki itse paikkaa?",
+    "Eivät välttämättä: osa voi olla siellä kuvattuja asiakirjoja, esineitä tai maalauksia."
+   ]
+  ]
+ }
+}

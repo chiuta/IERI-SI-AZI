@@ -1,0 +1,40 @@
+{
+ "tagline": "anallód agus anois",
+ "singular": "Seanghrianghraf",
+ "fields": {
+  "year": "Bliain",
+  "author": "Údar",
+  "license": "Ceadúnas"
+ },
+ "reports": {
+  "ok": "✅ An áit cheart",
+  "place": "📍 An áit mhícheart",
+  "missing": "❌ Níl le feiceáil níos mó"
+ },
+ "landing": {
+  "headline": "Cén chuma a bhí air anseo?",
+  "lead": "Grianghraif ó roimh 1970 ar léarscáil (an Rómáin). Téigh chuig an áit chéanna agus déan comparáid, nó úsáid grianghraif an teaghlaigh.",
+  "cards": [
+   [
+    "🖼️",
+    "Do chuid grianghraf",
+    "Leag seanghrianghraf ar cheann nua le sleamhnán. Fanann siad ar an bhfón."
+   ],
+   [
+    "📜",
+    "Údar agus ceadúnas",
+    "Is ó Wikimedia Commons a thagann na grianghraif."
+   ]
+  ],
+  "faq": [
+   [
+    "Cén fáth a bhfuil chomh beag sin grianghraf?",
+    "Is fíorbheag seanghrianghraf le comhordanáidí atá ag Commons, i mBúcáiríst agus Sibiu den chuid is mó. Is féidir grianghraif teaghlaigh a chur leis má tá cead agat iad a fhoilsiú."
+   ],
+   [
+    "An radhairc den áit iad go léir?",
+    "Ní gá: d’fhéadfadh cuid acu a bheith ina gcáipéisí, rudaí nó pictiúir a grianghrafadh ann."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "tagline": "tada ir dabar",
+ "singular": "Sena fotografija",
+ "fields": {
+  "year": "Metai",
+  "author": "Autorius",
+  "license": "Licencija"
+ },
+ "reports": {
+  "ok": "✅ Teisinga vieta",
+  "place": "📍 Neteisinga vieta",
+  "missing": "❌ Nebesimato"
+ },
+ "landing": {
+  "headline": "Kaip čia atrodė?",
+  "lead": "Iki 1970 m. darytos nuotraukos žemėlapyje (Rumunija). Nueikite į tą pačią vietą ir palyginkite arba naudokite šeimos nuotraukas.",
+  "cards": [
+   [
+    "🖼️",
+    "Jūsų nuotraukos",
+    "Uždėkite seną nuotrauką ant naujos su slankikliu. Jos lieka telefone."
+   ],
+   [
+    "📜",
+    "Autorius ir licencija",
+    "Fotografijos iš Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Kodėl tiek mažai nuotraukų?",
+    "Commons turi labai mažai senų nuotraukų su koordinatėmis, daugiausia iš Bukarešto ir Sibiu. Galite ten įkelti šeimos nuotraukas, jei turite teisę jas skelbti."
+   ],
+   [
+    "Ar visose matyti pati vieta?",
+    "Nebūtinai: kai kurios gali būti ten nufotografuoti dokumentai, daiktai ar paveikslai."
+   ]
+  ]
+ }
+}
