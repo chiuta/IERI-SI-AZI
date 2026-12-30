@@ -1,0 +1,40 @@
+{
+ "tagline": "abans i ara",
+ "singular": "Fotografia antiga",
+ "fields": {
+  "year": "Any",
+  "author": "Autor",
+  "license": "Llicència"
+ },
+ "reports": {
+  "ok": "✅ Lloc correcte",
+  "place": "📍 Lloc equivocat",
+  "missing": "❌ Ja no es veu"
+ },
+ "landing": {
+  "headline": "Com era abans?",
+  "lead": "Fotografies d'abans del 1970 sobre el mapa (Romania). Aneu al mateix lloc i compareu, o useu una foto familiar.",
+  "cards": [
+   [
+    "🖼️",
+    "La vostra foto",
+    "Superposeu una foto antiga sobre una de nova amb el control lliscant. Les fotos es queden al telèfon."
+   ],
+   [
+    "📜",
+    "Autor i llicència",
+    "Les imatges venen de Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Per què n'hi ha tan poques?",
+    "Commons té molt poques fotos antigues amb coordenades, sobretot a Bucarest i Sibiu. Hi podeu afegir fotos familiars si teniu el dret de publicar-les."
+   ],
+   [
+    "Totes són vistes del lloc?",
+    "No necessàriament: algunes poden ser documents, objectes o pintures fotografiats allà."
+   ]
+  ]
+ }
+}
