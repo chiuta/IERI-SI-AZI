@@ -1,0 +1,40 @@
+{
+ "tagline": "oʻsha paytda va hozir",
+ "singular": "Eski fotosurat",
+ "fields": {
+  "year": "Yil",
+  "author": "Muallif",
+  "license": "Litsenziya"
+ },
+ "reports": {
+  "ok": "✅ Toʻgʻri joy",
+  "place": "📍 Notoʻgʻri joy",
+  "missing": "❌ Endi koʻrinmaydi"
+ },
+ "landing": {
+  "headline": "Bu yer qanday koʻrinishda edi?",
+  "lead": "1970-yilgacha olingan fotosuratlar xaritada (Ruminiya). Oʻsha joyga borib solishtiring yoki oilaviy suratlaringizdan foydalaning.",
+  "cards": [
+   [
+    "🖼️",
+    "Oʻz suratlaringiz",
+    "Slayder yordamida eski suratni yangisining ustiga qoʻying. Suratlar telefonda qoladi."
+   ],
+   [
+    "📜",
+    "Muallif va litsenziya",
+    "Fotosuratlar Wikimedia Commonsʼdan olinadi."
+   ]
+  ],
+  "faq": [
+   [
+    "Nega suratlar bunchalik kam?",
+    "Commonsʼda koordinatali eski suratlar juda kam, asosan Buxarest va Sibiuda. Nashr etish huquqingiz boʻlsa, oilaviy suratlarni u yerga qoʻshishingiz mumkin."
+   ],
+   [
+    "Ularning hammasi joy koʻrinishimi?",
+    "Shart emas: baʼzilari oʻsha yerda suratga olingan hujjatlar, buyumlar yoki rasmlar boʻlishi mumkin."
+   ]
+  ]
+ }
+}

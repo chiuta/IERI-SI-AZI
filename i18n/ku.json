@@ -1,0 +1,40 @@
+{
+ "tagline": "wê demê û niha",
+ "singular": "Wêneya kevn",
+ "fields": {
+  "year": "Sal",
+  "author": "Nivîskar",
+  "license": "Lîsans"
+ },
+ "reports": {
+  "ok": "✅ Cihê rast",
+  "place": "📍 Cihê xelet",
+  "missing": "❌ Êdî nayê dîtin"
+ },
+ "landing": {
+  "headline": "Li vir çawa xuya dikir?",
+  "lead": "Wêneyên berî sala 1970an li ser nexşeyê (Romanya). Here heman cihî û bide ber hev, an wêneyên malbata xwe bi kar bîne.",
+  "cards": [
+   [
+    "🖼️",
+    "Wêneyên te bi xwe",
+    "Bi şemitokekê wêneyekî kevn deyne ser yekî nû. Ew di telefonê de dimînin."
+   ],
+   [
+    "📜",
+    "Nivîskar û lîsans",
+    "Wêne ji Wikimedia Commons tên."
+   ]
+  ],
+  "faq": [
+   [
+    "Çima wêne ewqas hindik in?",
+    "Li Commons pir hindik wêneyên kevn ên bi koordînat hene, bi piranî li Bukreş û Sibiu. Heke mafê te yê weşandinê hebe, tu dikarî wêneyên malbatê li wir zêde bikî."
+   ],
+   [
+    "Hemû dîmenên cih in?",
+    "Ne bi mecbûrî: dibe ku hin ji wan belge, tişt an tabloyên ku li wir hatine kişandin bin."
+   ]
+  ]
+ }
+}

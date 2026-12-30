@@ -1,0 +1,40 @@
+{
+ "tagline": "ngaleso sikhathi namanje",
+ "singular": "Isithombe esidala",
+ "fields": {
+  "year": "Unyaka",
+  "author": "Umbhali",
+  "license": "Ilayisensi"
+ },
+ "reports": {
+  "ok": "✅ Indawo efanele",
+  "place": "📍 Indawo okungeyona",
+  "missing": "❌ Akusabonakali"
+ },
+ "landing": {
+  "headline": "Kwakubukeka kanjani lapha?",
+  "lead": "Izithombe zangaphambi kuka-1970 emephini (eRomania). Yana endaweni efanayo uqhathanise, noma usebenzise izithombe zomndeni wakho.",
+  "cards": [
+   [
+    "🖼️",
+    "Izithombe zakho",
+    "Beka isithombe esidala phezu kwesisha usebenzisa isilayida. Zihlala ocingweni."
+   ],
+   [
+    "📜",
+    "Umbhali nelayisensi",
+    "Izithombe zivela ku-Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Kungani kunezithombe ezimbalwa kangaka?",
+    "I-Commons inezithombe ezidala ezimbalwa kakhulu ezinama-coordinate, iningi lazo e-Bucharest nase-Sibiu. Ungangeza izithombe zomndeni khona uma unelungelo lokuzishicilela."
+   ],
+   [
+    "Ingabe zonke zibonisa indawo?",
+    "Akunjalo ngempela: ezinye kungaba yimibhalo, izinto noma imidwebo ethwetshulwe lapho."
+   ]
+  ]
+ }
+}

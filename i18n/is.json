@@ -1,0 +1,40 @@
+{
+ "tagline": "þá og nú",
+ "singular": "Gömul ljósmynd",
+ "fields": {
+  "year": "Ár",
+  "author": "Höfundur",
+  "license": "Leyfi"
+ },
+ "reports": {
+  "ok": "✅ Réttur staður",
+  "place": "📍 Rangur staður",
+  "missing": "❌ Sést ekki lengur"
+ },
+ "landing": {
+  "headline": "Hvernig leit þetta út hér?",
+  "lead": "Ljósmyndir frá því fyrir 1970 á korti (Rúmenía). Farðu á sama stað og berðu saman, eða notaðu fjölskyldumyndirnar þínar.",
+  "cards": [
+   [
+    "🖼️",
+    "Þínar eigin myndir",
+    "Leggðu gamla mynd yfir nýja með sleða. Þær fara ekki úr símanum."
+   ],
+   [
+    "📜",
+    "Höfundur og leyfi",
+    "Ljósmyndirnar koma frá Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvers vegna eru svona fáar myndir?",
+    "Á Commons eru mjög fáar gamlar myndir með hnitum, aðallega frá Búkarest og Sibiu. Þú getur bætt fjölskyldumyndum þar við ef þú hefur rétt til að birta þær."
+   ],
+   [
+    "Eru þetta allt myndir af staðnum?",
+    "Ekki endilega: sumar geta verið skjöl, munir eða málverk sem voru ljósmynduð þar."
+   ]
+  ]
+ }
+}

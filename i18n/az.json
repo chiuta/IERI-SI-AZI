@@ -1,0 +1,40 @@
+{
+ "tagline": "o vaxt və indi",
+ "singular": "Köhnə fotoşəkil",
+ "fields": {
+  "year": "İl",
+  "author": "Müəllif",
+  "license": "Lisenziya"
+ },
+ "reports": {
+  "ok": "✅ Yer düzgündür",
+  "place": "📍 Yer səhvdir",
+  "missing": "❌ Artıq görünmür"
+ },
+ "landing": {
+  "headline": "Bura necə görünürdü?",
+  "lead": "1970-ci ildən əvvəlki fotoşəkillər xəritədə (Rumıniya). Eyni yerə gedib müqayisə edin və ya ailə fotolarınızdan istifadə edin.",
+  "cards": [
+   [
+    "🖼️",
+    "Öz fotolarınız",
+    "Sürüngəc vasitəsilə köhnə fotonu yenisinin üzərinə qoyun. Fotolar telefonda qalır."
+   ],
+   [
+    "📜",
+    "Müəllif və lisenziya",
+    "Fotoşəkillər Wikimedia Commons-dan götürülür."
+   ]
+  ],
+  "faq": [
+   [
+    "Niyə foto belə azdır?",
+    "Commons-da koordinatlı köhnə foto çox azdır, əsasən Buxarest və Sibiudandır. Dərc etmək hüququnuz varsa, ailə fotolarını ora əlavə edə bilərsiniz."
+   ],
+   [
+    "Hamısı yerin mənzərəsidirmi?",
+    "Mütləq deyil: bəziləri orada çəkilmiş sənədlər, əşyalar və ya rəsm əsərləri ola bilər."
+   ]
+  ]
+ }
+}

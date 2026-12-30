@@ -1,0 +1,40 @@
+{
+ "tagline": "da da yanzu",
+ "singular": "Tsohon hoto",
+ "fields": {
+  "year": "Shekara",
+  "author": "Marubuci/mai hoto",
+  "license": "Lasisi"
+ },
+ "reports": {
+  "ok": "✅ Wurin daidai ne",
+  "place": "📍 Wurin ba daidai ba",
+  "missing": "❌ Ba a ƙara ganinsa"
+ },
+ "landing": {
+  "headline": "Yaya wurin yake a da?",
+  "lead": "Hotunan kafin 1970 a kan taswira (Romania). Je wurin ɗaya ka kwatanta, ko ka yi amfani da hotunan iyalinka.",
+  "cards": [
+   [
+    "🖼️",
+    "Hotunanka",
+    "Ɗora tsohon hoto a kan sabo da zamiya. Suna kan waya kawai."
+   ],
+   [
+    "📜",
+    "Mai hoto da lasisi",
+    "Hotunan sun fito daga Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Me ya sa hotuna suka yi kaɗan?",
+    "Commons yana da tsofaffin hotuna kaɗan ƙwarai masu ma'aunin wuri, yawanci a Bucharest da Sibiu. Za ka iya ƙara hotunan iyali a can idan kana da haƙƙin wallafa su."
+   ],
+   [
+    "Shin dukansu suna nuna wurin?",
+    "Ba lallai ba: wasu na iya zama takardu, abubuwa ko zane-zane da aka ɗauki hotonsu a can."
+   ]
+  ]
+ }
+}

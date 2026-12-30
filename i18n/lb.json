@@ -1,0 +1,40 @@
+{
+ "tagline": "fréier an haut",
+ "singular": "Al Fotografie",
+ "fields": {
+  "year": "Joer",
+  "author": "Auteur",
+  "license": "Lizenz"
+ },
+ "reports": {
+  "ok": "✅ Richteg Plaz",
+  "place": "📍 Falsch Plaz",
+  "missing": "❌ Net méi ze gesinn"
+ },
+ "landing": {
+  "headline": "Wéi huet et hei ausgesinn?",
+  "lead": "Fotografien vu virun 1970 op enger Kaart (Rumänien). Gitt op déi selwecht Plaz a vergläicht, oder benotzt Är Familljefotoen.",
+  "cards": [
+   [
+    "🖼️",
+    "Är eege Fotoen",
+    "Leet mat engem Schieber eng al Foto iwwer eng nei. Si bleiwen um Telefon."
+   ],
+   [
+    "📜",
+    "Auteur a Lizenz",
+    "D'Fotografië komme vu Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Firwat sou wéineg Fotoen?",
+    "Commons huet ganz wéineg al Fotoe mat Koordinaten, meeschtens vu Bukarest a Sibiu. Dir kënnt do Familljefotoen derbäisetzen, wann Dir d'Recht hutt, se ze publizéieren."
+   ],
+   [
+    "Sinn dat alles Usiichte vun der Plaz?",
+    "Net onbedéngt: verschidde kënnen Dokumenter, Objeten oder Biller sinn, déi do fotograféiert goufen."
+   ]
+  ]
+ }
+}

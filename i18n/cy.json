@@ -1,0 +1,40 @@
+{
+ "tagline": "ddoe a heddiw",
+ "singular": "Hen ffotograff",
+ "fields": {
+  "year": "Blwyddyn",
+  "author": "Awdur",
+  "license": "Trwydded"
+ },
+ "reports": {
+  "ok": "✅ Lle cywir",
+  "place": "📍 Lle anghywir",
+  "missing": "❌ Ddim i'w weld bellach"
+ },
+ "landing": {
+  "headline": "Sut olwg oedd yma?",
+  "lead": "Ffotograffau o cyn 1970 ar fap (Rwmania). Ewch i'r un man a chymharu, neu defnyddiwch luniau'ch teulu.",
+  "cards": [
+   [
+    "🖼️",
+    "Eich lluniau eich hun",
+    "Gosodwch hen lun dros un newydd gyda llithrydd. Maent yn aros ar y ffôn."
+   ],
+   [
+    "📜",
+    "Awdur a thrwydded",
+    "Daw'r ffotograffau o Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Pam cyn lleied o luniau?",
+    "Ychydig iawn o hen luniau â chyfesurynnau sydd ar Commons, yn bennaf yn Bucharest a Sibiu. Gallwch ychwanegu lluniau teulu yno os oes gennych yr hawl i'w cyhoeddi."
+   ],
+   [
+    "Ai golygfeydd o'r lle ydyn nhw i gyd?",
+    "Ddim o reidrwydd: gall rhai fod yn ddogfennau, gwrthrychau neu baentiadau y tynnwyd eu llun yno."
+   ]
+  ]
+ }
+}

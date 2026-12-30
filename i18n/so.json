@@ -1,0 +1,40 @@
+{
+ "tagline": "waagii hore iyo hadda",
+ "singular": "Sawir duug ah",
+ "fields": {
+  "year": "Sanadka",
+  "author": "Qoraaga",
+  "license": "Shatiga"
+ },
+ "reports": {
+  "ok": "✅ Meeshii saxda ahayd",
+  "place": "📍 Meel khaldan",
+  "missing": "❌ Hadda lama arki karo"
+ },
+ "landing": {
+  "headline": "Sidee bay halkani u ekayd?",
+  "lead": "Sawirro la qaaday 1970 kahor oo khariidad ku yaal (Romania). Isla goobta tag oo barbar dhig, ama isticmaal sawirradaada qoyska.",
+  "cards": [
+   [
+    "🖼️",
+    "Sawirradaada",
+    "Sawir duug ah ku dul saar mid cusub adigoo isticmaalaya slaydh. Telefoonka ayay ku hadhayaan."
+   ],
+   [
+    "📜",
+    "Qoraaga iyo shatiga",
+    "Sawirradu waxay ka yimaadaan Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Maxay sawirradu u yar yihiin?",
+    "Commons waxay haysaa sawirro duug ah oo aad u yar oo leh isku-duwayaal (coordinates), badankood Bucharest iyo Sibiu. Sawirrada qoyska halkaas ayaad ku dari kartaa haddaad xaq u leedahay inaad daabacdo."
+   ],
+   [
+    "Dhammaantood ma muuqaalka goobta ayay yihiin?",
+    "Daruuri maaha: qaar waxay noqon karaan dukumentiyo, walxo ama rinjiyeyn halkaas lagu sawiray."
+   ]
+  ]
+ }
+}

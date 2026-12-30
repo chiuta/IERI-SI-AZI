@@ -1,0 +1,40 @@
+{
+ "tagline": "orduan eta orain",
+ "singular": "Argazki zaharra",
+ "fields": {
+  "year": "Urtea",
+  "author": "Egilea",
+  "license": "Lizentzia"
+ },
+ "reports": {
+  "ok": "✅ Leku zuzena",
+  "place": "📍 Leku okerra",
+  "missing": "❌ Jada ez da ikusten"
+ },
+ "landing": {
+  "headline": "Nolakoa zen hau?",
+  "lead": "1970 aurreko argazkiak mapa batean (Errumania). Joan leku berera eta alderatu, edo erabili zure familiako argazkiak.",
+  "cards": [
+   [
+    "🖼️",
+    "Zure argazkiak",
+    "Jarri argazki zahar bat berri baten gainean graduatzaile batekin. Telefonoan geratzen dira."
+   ],
+   [
+    "📜",
+    "Egilea eta lizentzia",
+    "Argazkiak Wikimedia Commons-etik datoz."
+   ]
+  ],
+  "faq": [
+   [
+    "Zergatik hain argazki gutxi?",
+    "Commons-ek koordenatudun argazki zahar oso gutxi ditu, gehienak Bukaresten eta Sibiun. Familiako argazkiak bertan gehi ditzakezu, argitaratzeko eskubidea baduzu."
+   ],
+   [
+    "Denak dira lekuaren ikuspegiak?",
+    "Ez nahitaez: batzuk bertan argazkia atera zaien dokumentuak, objektuak edo margolanak izan daitezke."
+   ]
+  ]
+ }
+}

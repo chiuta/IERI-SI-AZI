@@ -1,0 +1,40 @@
+{
+ "tagline": "ìgbà náà àti ìsinsìnyí",
+ "singular": "Fọ́tò àtijọ́",
+ "fields": {
+  "year": "Ọdún",
+  "author": "Òǹṣẹ̀dá",
+  "license": "Ìwé àṣẹ"
+ },
+ "reports": {
+  "ok": "✅ Ibi tó tọ́",
+  "place": "📍 Ibi tí kò tọ́",
+  "missing": "❌ Kò hàn mọ́"
+ },
+ "landing": {
+  "headline": "Báwo ni ibí ṣe rí tẹ́lẹ̀?",
+  "lead": "Àwọn fọ́tò láti ṣáájú 1970 lórí máàpù (Romania). Lọ sí ibi kan náà kí o fi wéra, tàbí lo àwọn fọ́tò ìdílé rẹ.",
+  "cards": [
+   [
+    "🖼️",
+    "Àwọn fọ́tò tirẹ",
+    "Gbé fọ́tò àtijọ́ lé tuntun pẹ̀lú ohun ìfàsẹ́yìn-síwájú. Wọn kì í kúrò lórí fóònù."
+   ],
+   [
+    "📜",
+    "Òǹṣẹ̀dá àti ìwé àṣẹ",
+    "Àwọn fọ́tò wá láti Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Kí ló dé tí fọ́tò fi kéré bẹ́ẹ̀?",
+    "Commons ní fọ́tò àtijọ́ díẹ̀ gan-an tí ó ní kóòdínéètì, púpọ̀ jùlọ ní Bucharest àti Sibiu. O lè fi fọ́tò ìdílé kún un níbẹ̀ tí o bá ní ẹ̀tọ́ láti tẹ̀ wọ́n jáde."
+   ],
+   [
+    "Ṣé gbogbo wọn ni ìwò ibi náà?",
+    "Kì í ṣe dandan: àwọn kan lè jẹ́ ìwé, nǹkan tàbí àwòrán kíkùn tí a ya fọ́tò wọn níbẹ̀."
+   ]
+  ]
+ }
+}
