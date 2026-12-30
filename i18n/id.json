@@ -1,0 +1,40 @@
+{
+ "tagline": "dulu dan sekarang",
+ "singular": "Foto lama",
+ "fields": {
+  "year": "Tahun",
+  "author": "Pembuat",
+  "license": "Lisensi"
+ },
+ "reports": {
+  "ok": "✅ Tempat benar",
+  "place": "📍 Tempat salah",
+  "missing": "❌ Sudah tidak terlihat"
+ },
+ "landing": {
+  "headline": "Seperti apa dulu di sini?",
+  "lead": "Foto sebelum 1970 di peta (Rumania). Datangi titik yang sama dan bandingkan, atau pakai foto keluarga Anda.",
+  "cards": [
+   [
+    "🖼️",
+    "Foto Anda sendiri",
+    "Tumpuk foto lama di atas foto baru dengan penggeser. Foto tetap di ponsel."
+   ],
+   [
+    "📜",
+    "Pembuat dan lisensi",
+    "Foto berasal dari Wikimedia Commons."
+   ]
+  ],
+  "faq": [
+   [
+    "Mengapa fotonya sedikit?",
+    "Commons punya sangat sedikit foto lama berkoordinat, kebanyakan di Bukares dan Sibiu. Anda bisa menambahkan foto keluarga di sana jika berhak menerbitkannya."
+   ],
+   [
+    "Apakah semuanya pemandangan tempat itu?",
+    "Belum tentu: sebagian bisa berupa dokumen, benda, atau lukisan yang difoto di sana."
+   ]
+  ]
+ }
+}
